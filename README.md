@@ -1,19 +1,133 @@
-# React + Vite
+# 🍔 Online Food Delivery System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An Online Food Delivery Web Application developed using React.js, JavaScript, CSS3 and Vite.
 
-Currently, two official plugins are available:
+## 🚀 Project Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 1. Customer Module
+- Customer Signup
+- Password-Based Login
+- View Available Restaurants
+- Select Restaurant
+- Browse Food Items
+- View Food Images, Prices and Ratings
+- Food Categories: Veg, Non-Veg, Cakes, Juices, Drinks, Burgers, Pizzas and Biryani
+- Add Items to Cart
+- Increase and Decrease Quantity
+- View Cart and Total Price
+- Add Delivery Address
+- Edit Delivery Address
+- Select Payment Method
+- PhonePe, Google Pay, Paytm and Cash on Delivery
+- Place Orders
+- View My Orders
+- Track Order Status
 
-## React Compiler
+### 2. Admin Module
+- Admin Login
+- Admin Dashboard
+- Add New Food Items
+- Edit Food Items
+- Delete Food Items
+- Manage Food Categories
+- Manage Food Prices
+- View Customer Orders
+- Accept and Manage Orders
+- Update Order Status
+- View Customer Details
+- View Delivery Addresses
+- Assign Orders to Delivery Boys
+- Manage Delivery Assignments
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### 3. Delivery Boy Module
+- Delivery Boy Login
+- View Assigned Orders
+- Accept Assigned Orders
+- View Restaurant Details
+- View Customer Delivery Address
+- Pick Up Orders
+- Update Status to Picked Up
+- Deliver Orders to Customers
+- Update Status to Delivered
+- View Delivery Status
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## 🔄 Project Workflow
 
-## Expanding the ESLint configuration
+Customer → Signup/Login → Select Restaurant → Select Food → Add to Cart → Add Address → Payment → Place Order → Admin Manages Order → Assign Delivery Boy → Order Pickup → Delivered → Customer Views Status.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend |
+| JavaScript | Application Logic |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| Vite | Development Server |
+| LocalStorage | Browser Data Storage |
+| Git | Version Control |
+| GitHub | Source Code Hosting |
+
+## 📂 Project Structure
+
+```text
+online-food/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── style.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## ▶️ Installation and Execution
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/pothaganisaranya2006-cmd/online-food.git
+```
+
+### Step 2: Navigate to Project
+
+```bash
+cd online-food
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Run Application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## 💾 Data Storage
+
+Browser LocalStorage is used for storing application data.
+
+## 🎯 Project Objective
+
+To develop an online food ordering platform that connects customers, restaurants, administrators and delivery personnel through a convenient food ordering and delivery management system.
+
+## 👩‍💻 Developer
+
+**Online Food Delivery System**
+
+GitHub: https://github.com/pothaganisaranya2006-cmd
+
+## ⭐ Thank You
+
+Thank you for visiting my Online Food Delivery System project!
